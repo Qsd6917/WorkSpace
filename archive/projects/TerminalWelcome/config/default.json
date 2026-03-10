@@ -1,0 +1,30 @@
+{
+  "username": "User",
+  "theme": "Ocean",
+  "setup_completed": false,
+  "modules": [
+    "greeting",
+    "today",
+    "system",
+    "shortcuts"
+  ],
+  "weather": {
+    "city": "Shanghai",
+    "api_key": ""
+  },
+  "system_info": {
+    "show_cpu": true,
+    "show_memory": true,
+    "show_disk": true
+  },
+  "shortcuts": [
+    {
+      "name": "WorkSpace",
+      "path": "d:\\WorkSpace"
+    },
+    {
+      "name": "TerminalWelcome",
+      "path": "d:\\WorkSpace\\TerminalWelcome"
+    }
+  ]
+}

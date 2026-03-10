@@ -1,0 +1,26 @@
+{
+  "patterns": {
+    "pat-2026-03-10-init": {
+      "id": "pat-2026-03-10-init",
+      "name": "Initial System Pattern",
+      "source": "system_initialization",
+      "confidence": 1.0,
+      "applications": 0,
+      "created": "2026-03-10",
+      "category": "system",
+      "pattern": "Initialize system with basic memory structures",
+      "problem": "Systems need initial setup to begin learning",
+      "solution": {
+        "approach": "Establish multi-memory architecture with semantic, episodic, and working memory",
+        "steps": [
+          "Create memory directory structure",
+          "Initialize semantic memory with base patterns",
+          "Set up episodic logging mechanism",
+          "Establish working memory for session context"
+        ]
+      },
+      "quality_rules": [],
+      "target_skills": ["self-improving-agent"]
+    }
+  }
+}

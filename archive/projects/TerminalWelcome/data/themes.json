@@ -1,0 +1,29 @@
+{
+  "Ocean": {
+    "Primary": "Blue",
+    "Secondary": "Cyan",
+    "Accent": "White",
+    "Background": "Black",
+    "Success": "Green",
+    "Error": "Red",
+    "Warning": "Yellow"
+  },
+  "Sunset": {
+    "Primary": "Magenta",
+    "Secondary": "Yellow",
+    "Accent": "Cyan",
+    "Background": "Black",
+    "Success": "Green",
+    "Error": "Red",
+    "Warning": "DarkYellow"
+  },
+  "Forest": {
+    "Primary": "DarkGreen",
+    "Secondary": "Green",
+    "Accent": "Yellow",
+    "Background": "Black",
+    "Success": "DarkCyan",
+    "Error": "DarkRed",
+    "Warning": "DarkYellow"
+  }
+}

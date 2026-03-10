@@ -1,0 +1,8 @@
+- [x] `src/styles/theme.css` 已创建并包含 CSS 变量
+- [x] Tailwind 配置已更新为使用语义化 Token
+- [x] `App.tsx` 中的内联样式已移除
+- [x] 所有 TSX 文件中的硬编码 Hex `#005BAC` 已移除
+- [x] 所有 TSX 文件中的硬编码 Hex `#004280` 已移除
+- [x] 暗色模式切换功能正常，且使用新变量
+- [x] 主色和文本色的对比度自动检测通过 (WCAG AA)
+- [x] 设计规范页面 (Design System) 视觉验证一致

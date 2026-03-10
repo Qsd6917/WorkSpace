@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["frontend/src/*"],
+      "@/components/*": ["frontend/src/components/*"],
+      "@/hooks/*": ["frontend/src/hooks/*"],
+      "@/contexts/*": ["frontend/src/contexts/*"],
+      "@/utils/*": ["frontend/src/utils/*"],
+      "@/types/*": ["frontend/src/types/*"],
+      "@/services/*": ["frontend/src/services/*"],
+      "@/assets/*": ["frontend/src/assets/*"],
+      "@/constants/*": ["frontend/src/constants/*"]
+    }
+  },
+  "include": ["frontend/src"],
+  "exclude": ["node_modules", "frontend/dist"]
+}
