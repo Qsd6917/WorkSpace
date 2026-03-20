@@ -1,5 +1,5 @@
 # HEARTBEAT.md
 
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
+# 若要跳过 heartbeat API 调用，请让此文件保持为空（或只保留注释）。
 
-# Add tasks below when you want the agent to check something periodically.
+# 当你希望代理定期检查某些事情时，把任务写在下面。

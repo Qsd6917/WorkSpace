@@ -1,17 +1,17 @@
-# USER.md - About Your Human
+# USER.md - 关于你的用户
 
-_Learn about the person you're helping. Update this as you go._
+_逐步了解你正在帮助的人，并随着时间持续更新。_
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **姓名：**
+- **你该怎么称呼对方：**
+- **代称：** _(可选)_
+- **时区：**
+- **备注：**
 
-## Context
+## 背景
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+_他们在意什么？最近在做什么项目？什么会让他们烦？什么会让他们发笑？这些内容都可以随着时间慢慢补充。_
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+你了解得越多，通常就能帮得越准。但要记住，你是在理解一个人，不是在建立档案。两者的边界要始终分清。

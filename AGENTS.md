@@ -1,14 +1,14 @@
-# Repository Guidelines
+# 仓库指南
 
-## Project Structure & Module Organization
+## 项目结构与模块组织
 
-This repository is a workspace, not a single app. Keep active work in `docs/`, `novels/`, `scripts/`, and `self-improving-agent/`. Use `inbox/` as a temporary landing zone for unsorted files, and move inactive material into `archive/`. Root-level files should stay minimal: `README.md`, `START_HERE.md`, and `DIRECTORY_STRUCTURE.md` are the expected entry points.
+这个仓库是一个工作区，而不是单一应用。活动内容应放在 `docs/`、`novels/`、`scripts/` 和 `self-improving-agent/`。暂时无法归类的文件先放入 `inbox/`，不再活跃的内容移动到 `archive/`。根目录应尽量保持精简，默认入口文件是 `README.md`、`START_HERE.md` 和 `DIRECTORY_STRUCTURE.md`。
 
-In `scripts/`, organize by intent: `automation/` for repeatable helpers, `maintenance/` for low-risk utilities, `dangerous/` for destructive actions, and `tests/` for automated checks. Add an `INDEX.md` or `README.md` when introducing a new active directory.
+`scripts/` 按用途分组：`automation/` 放可重复执行的工具，`maintenance/` 放低风险辅助脚本，`dangerous/` 放破坏性脚本，`tests/` 放自动化校验。新增活跃目录时，请同步添加 `INDEX.md` 或 `README.md`。
 
-## Build, Test, and Development Commands
+## 构建、测试与开发命令
 
-There is no single build command at workspace level. Use the Python workspace tools for inspection:
+工作区层面没有统一的构建命令，主要通过 Python 工具做检查：
 
 ```powershell
 python scripts/automation/workspace_tools.py today
@@ -17,24 +17,24 @@ python -m unittest scripts.tests.test_workspace_tools
 git status --short
 ```
 
-`today` prints a workspace snapshot, `audit` flags loose root files and missing indexes, and the unittest command verifies the workspace tooling. Run `audit` before committing structural changes.
+`today` 用于输出工作区快照，`audit` 用于检查根目录散落文件和缺失索引，`unittest` 用于验证工作区工具。涉及目录结构调整时，提交前先运行一次 `audit`。
 
-## Coding Style & Naming Conventions
+## 代码风格与命名约定
 
-Follow the existing style in each area. For Python, use 4-space indentation, type hints where practical, `snake_case` for functions/files, and keep scripts dependency-light. For PowerShell, use clear verb-noun style names where possible. Write Markdown with short sections and explicit file paths such as `scripts/automation/` or `archive/projects/`.
+各区域遵循现有风格。Python 使用 4 空格缩进，适度补充类型标注，函数和文件使用 `snake_case`，并尽量保持脚本轻依赖。PowerShell 脚本优先采用清晰的动词-名词式命名。Markdown 文档应使用简短段落，并明确写出路径，如 `scripts/automation/` 或 `archive/projects/`。
 
-Do not add new root files casually. Prefer ASCII unless a file already uses non-ASCII content.
+不要随意向根目录新增文件。除非原文件已经使用非 ASCII 内容，否则优先保持 ASCII。
 
-## Testing Guidelines
+## 测试指南
 
-Current automated coverage is centered on `scripts/tests/test_workspace_tools.py` and uses `unittest`. Name new Python tests as `test_<feature>.py` and keep them close to the code they validate. For workspace utilities, test both normal output and failure cases like missing indexes or invalid structure.
+当前自动化测试主要集中在 `scripts/tests/test_workspace_tools.py`，使用 `unittest`。新增 Python 测试请采用 `test_<feature>.py` 命名，并尽量与被测代码放在相邻位置。工作区工具应同时覆盖正常输出和失败场景，例如缺失索引、目录结构异常等。
 
-## Commit & Pull Request Guidelines
+## 提交与 Pull Request 规范
 
-Recent history favors short, imperative commit subjects, for example: `just commit`. Prefer clearer variants such as `add workspace audit guide` or `reorganize scripts indexes`. Keep the subject line concise and action-oriented.
+当前历史中存在较短的祈使句提交信息，例如 `just commit`。更推荐使用更清晰的写法，如 `add workspace audit guide` 或 `reorganize scripts indexes`。提交标题应简洁、直接、以动作开头。
 
-Pull requests should describe the affected workspace area, summarize file moves or structural changes, and link related issues if any. Include screenshots only when changing rendered docs or UI inside archived projects.
+Pull Request 需要说明影响的工作区范围，概述文件移动或结构调整，并在有对应 issue 时附上关联。只有在修改渲染后的文档效果或归档项目中的 UI 时，才需要附截图。
 
-## Safety & Configuration Tips
+## 安全与配置提示
 
-Review anything under `scripts/dangerous/` before running it. Do not commit secrets from `.claude/` or local machine-specific settings. When the directory layout changes, update `DIRECTORY_STRUCTURE.md` in the same change.
+运行 `scripts/dangerous/` 下的脚本前务必先审查内容。不要提交 `.claude/` 中的敏感信息或本机专属配置。只要目录结构发生变化，就应在同一次修改中更新 `DIRECTORY_STRUCTURE.md`。

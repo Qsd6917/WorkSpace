@@ -1,19 +1,19 @@
-# TOOLS.md - Local Notes
+# TOOLS.md - 本地备注
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+Skills 决定工具**怎么工作**。这个文件记录的是**你的本地细节**，也就是只属于当前环境的那部分信息。
 
-## What Goes Here
+## 这里适合写什么
 
-Things like:
+例如：
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+- 摄像头名称和位置
+- SSH 主机和别名
+- 偏好的 TTS 声线
+- 音箱或房间名称
+- 设备昵称
+- 任何与环境强相关的信息
 
-## Examples
+## 示例
 
 ```markdown
 ### Cameras
@@ -31,10 +31,10 @@ Things like:
 - Default speaker: Kitchen HomePod
 ```
 
-## Why Separate?
+## 为什么要分开
 
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
+Skills 是可共享的；你的本地环境不是。把两者分开，意味着你可以在不丢失个人备注的前提下更新 skills，也能在共享 skills 时不泄露你的基础设施信息。
 
 ---
 
-Add whatever helps you do your job. This is your cheat sheet.
+把任何能提升工作效率的内容都写进来。这里就是你的速查表。

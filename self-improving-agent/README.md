@@ -1,92 +1,91 @@
-# Self-Improving Agent
+# 自我改进代理
 
-> "An AI agent that learns from every interaction, accumulating patterns and insights to continuously improve its own capabilities." — Based on 2025 lifelong learning research
+> “一种能够从每次交互中学习、积累模式与洞见，并持续提升自身能力的 AI 代理。” 基于 2025 年终身学习研究。
 
-## Overview
+## 概述
 
-This is a **universal self-improvement system** that learns from ALL skill experiences, not just PRDs. It implements a complete feedback loop with:
+这是一个**通用型自我改进系统**，学习来源覆盖所有技能使用经验，而不仅仅是 PRD。系统实现了完整的反馈闭环，包括：
 
-- **Multi-Memory Architecture**: Semantic + Episodic + Working memory
-- **Self-Correction**: Detects and fixes skill guidance errors
-- **Self-Validation**: Periodically verifies skill accuracy
-- **Hooks Integration**: Auto-triggers on skill events (before_start, after_complete, on_error)
-- **Evolution Markers**: Traceable changes with source attribution
+- **多记忆架构**：语义记忆 + 情节记忆 + 工作记忆
+- **自我纠错**：检测并修复技能指引错误
+- **自我验证**：周期性验证技能准确性
+- **Hooks 集成**：在技能事件上自动触发（before_start、after_complete、on_error）
+- **进化标记**：带来源归因的可追踪变更
 
-## Research-Based Design
+## 基于研究的设计
 
-Based on 2025 research:
+设计依据来自 2025 年相关研究：
 
-| Research | Key Insight | Application |
+| 研究 | 核心洞见 | 应用方式 |
 |----------|-------------|-------------|
-| [SimpleMem](https://arxiv.org/html/2601.02553v1) | Efficient lifelong memory | Pattern accumulation system |
-| [Multi-Memory Survey](https://dl.acm.org/doi/10.1145/3748302) | Semantic + Episodic memory | World knowledge + experiences |
-| [Lifelong Learning](https://arxiv.org/html/2501.07278v1) | Continuous task stream learning | Learn from every skill use |
-| [Evo-Memory](https://shothota.medium.com/evo-memory-deepminds-new-benchmark) | Test-time lifelong learning | Real-time adaptation |
+| [SimpleMem](https://arxiv.org/html/2601.02553v1) | 高效终身记忆 | 模式积累系统 |
+| [Multi-Memory Survey](https://dl.acm.org/doi/10.1145/3748302) | 语义记忆 + 情节记忆 | 世界知识与经验结合 |
+| [Lifelong Learning](https://arxiv.org/html/2501.07278v1) | 连续任务流学习 | 从每次技能使用中学习 |
+| [Evo-Memory](https://shothota.medium.com/evo-memory-deepminds-new-benchmark) | 测试时终身学习 | 实时适应 |
 
-## The Self-Improvement Loop
+## 自我改进闭环
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    UNIVERSAL SELF-IMPROVEMENT                    │
+│                         通用自我改进闭环                        │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
-│   Skill Event → Extract Experience → Abstract Pattern → Update  │
-│        │                  │                │         │          │
-│        ▼                  ▼                ▼         ▼          │
+│   技能事件 → 提取经验 → 抽象模式 → 更新                         │
+│      │            │            │          │                      │
+│      ▼            ▼            ▼          ▼                      │
 │   ┌─────────────────────────────────────────────────────┐       │
-│   │              MULTI-MEMORY SYSTEM                      │       │
+│   │                   多记忆系统                          │       │
 │   ├─────────────────────────────────────────────────────┤       │
-│   │  Semantic Memory   │  Episodic Memory  │ Working Memory │  │
-│   │  (Patterns/Rules)  │  (Experiences)    │  (Current)     │  │
-│   │  memory/semantic/  │  memory/episodic/ │  memory/working/│  │
+│   │  语义记忆        │  情节记忆        │ 工作记忆         │       │
+│   │  模式/规则       │  具体经历        │ 当前上下文       │       │
 │   └─────────────────────────────────────────────────────┘       │
 │                                                                 │
 │   ┌─────────────────────────────────────────────────────┐       │
-│   │              FEEDBACK LOOP                            │       │
-│   │  User Feedback → Confidence Update → Pattern Adapt   │       │
+│   │                    反馈闭环                           │       │
+│   │    用户反馈 → 置信度更新 → 模式适配                   │       │
 │   └─────────────────────────────────────────────────────┘       │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-## When This Activates
+## 何时触发
 
-### Automatic Triggers (via hooks)
+### 自动触发（通过 hooks）
 
-| Event | Trigger | Action |
+| 事件 | 触发条件 | 动作 |
 |-------|---------|--------|
-| **before_start** | Any skill starts | Log session start |
-| **after_complete** | Any skill completes | Extract patterns, update skills |
-| **on_error** | Bash returns non-zero exit | Capture error context, trigger self-correction |
+| **before_start** | 任意技能启动 | 记录会话开始 |
+| **after_complete** | 任意技能完成 | 提取模式，更新技能 |
+| **on_error** | Bash 非零退出 | 捕获错误上下文，触发自我纠错 |
 
-### Manual Triggers
+### 手动触发
 
-- User says "自我进化", "self-improve", "从经验中学习"
-- User says "分析今天的经验", "总结教训"
-- User asks to improve a specific skill
+- 用户说“自我进化”“self-improve”“从经验中学习”
+- 用户说“分析今天的经验”“总结教训”
+- 用户要求改进某个具体技能
 
-## Evolution Priority Matrix
+## 进化优先级矩阵
 
-Trigger evolution when new reusable knowledge appears:
+当出现可复用的新知识时，触发进化：
 
-| Trigger | Target Skill | Priority | Action |
+| 触发器 | 目标技能 | 优先级 | 动作 |
 |---------|--------------|----------|--------|
-| New PRD pattern discovered | prd-planner | High | Add to quality checklist |
-| Architecture tradeoff clarified | architecting-solutions | High | Add to decision patterns |
-| API design rule learned | api-designer | High | Update template |
-| Debugging fix discovered | debugger | High | Add to anti-patterns |
-| Review checklist gap | code-reviewer | High | Add checklist item |
-| Perf/security insight | performance-engineer, security-auditor | High | Add to patterns |
-| UI/UX spec issue | prd-planner, architecting-solutions | High | Add visual spec requirements |
-| React/state pattern | debugger, refactoring-specialist | Medium | Add to patterns |
-| Test strategy improvement | test-automator, qa-expert | Medium | Update approach |
-| CI/deploy fix | deployment-engineer | Medium | Add to troubleshooting |
+| 发现新的 PRD 模式 | prd-planner | 高 | 加入质量检查表 |
+| 架构取舍得到澄清 | architecting-solutions | 高 | 加入决策模式 |
+| 学到 API 设计规则 | api-designer | 高 | 更新模板 |
+| 发现调试修复模式 | debugger | 高 | 加入反模式清单 |
+| 评审检查项有缺口 | code-reviewer | 高 | 补充检查项 |
+| 得到性能/安全洞见 | performance-engineer, security-auditor | 高 | 加入模式库 |
+| 发现 UI/UX 规格问题 | prd-planner, architecting-solutions | 高 | 补充视觉规格要求 |
+| 发现 React/状态模式 | debugger, refactoring-specialist | 中 | 加入模式库 |
+| 测试策略得到改进 | test-automator, qa-expert | 中 | 更新方法 |
+| CI/部署修复出现 | deployment-engineer | 中 | 加入排障说明 |
 
-## Multi-Memory Architecture
+## 多记忆架构
 
-### 1. Semantic Memory (`memory/semantic-patterns.json`)
+### 1. 语义记忆（`memory/semantic-patterns.json`）
 
-Stores **abstract patterns and rules** reusable across contexts:
+用于存储可跨上下文复用的**抽象模式与规则**：
 
 ```json
 {
@@ -109,9 +108,9 @@ Stores **abstract patterns and rules** reusable across contexts:
 }
 ```
 
-### 2. Episodic Memory (`memory/episodic/`)
+### 2. 情节记忆（`memory/episodic/`）
 
-Stores **specific experiences and what happened**:
+用于存储**具体经历及其经过**：
 
 ```
 memory/episodic/
@@ -121,39 +120,22 @@ memory/episodic/
 │   └── 2025-01-12-refactoring.json
 ```
 
-```json
-{
-  "id": "ep-2025-01-11-001",
-  "timestamp": "2025-01-11T10:30:00Z",
-  "skill": "debugger",
-  "situation": "User reported data not refreshing after form submission",
-  "root_cause": "Empty callback in onRefresh prop",
-  "solution": "Implement actual refresh logic in callback",
-  "lesson": "Always verify callbacks are not empty functions",
-  "related_pattern": "callback_verification",
-  "user_feedback": {
-    "rating": 8,
-    "comments": "This was exactly the issue"
-  }
-}
-```
+### 3. 工作记忆（`memory/working/`）
 
-### 3. Working Memory (`memory/working/`)
-
-Stores **current session context**:
+用于存储**当前会话上下文**：
 
 ```
 memory/working/
-├── current_session.json   # Active session data
-├── last_error.json        # Error context for self-correction
-└── session_end.json       # Session end marker
+├── current_session.json   # 当前会话数据
+├── last_error.json        # 用于自我纠错的错误上下文
+└── session_end.json       # 会话结束标记
 ```
 
-## Self-Improvement Process
+## 自我改进流程
 
-### Phase 1: Experience Extraction
+### 阶段 1：提取经验
 
-After any skill completes, extract:
+每次技能执行完成后，提取以下信息：
 
 ```yaml
 What happened:
@@ -171,130 +153,53 @@ User Feedback:
   comments: {specific feedback}
 ```
 
-### Phase 2: Pattern Abstraction
+### 阶段 2：抽象模式
 
-Convert experiences to reusable patterns:
+将经验转化为可复用模式：
 
-| Concrete Experience | Abstract Pattern | Target Skill |
+| 具体经验 | 抽象模式 | 目标技能 |
 |--------------------|------------------|--------------|
-| "User forgot to save PRD notes" | "Always persist thinking to files" | prd-planner |
-| "Code review missed SQL injection" | "Add security checklist item" | code-reviewer |
-| "Callback was empty, didn't work" | "Verify callback implementations" | debugger |
-| "Net APY position ambiguous" | "UI specs need exact relative positions" | prd-planner |
+| “用户忘记保存 PRD 笔记” | “始终把思考落到文件中” | prd-planner |
+| “代码评审漏掉 SQL 注入” | “补充安全检查项” | code-reviewer |
+| “回调是空的，功能失效” | “验证回调是否真正实现” | debugger |
+| “Net APY 位置含糊” | “UI 规格需明确相对位置” | prd-planner |
 
-**Abstraction Rules:**
+### 阶段 3：更新技能
 
-```yaml
-If experience_repeats 3+ times:
-  pattern_level: critical
-  action: Add to skill's "Critical Mistakes" section
-
-If solution_was_effective:
-  pattern_level: best_practice
-  action: Add to skill's "Best Practices" section
-
-If user_rating >= 7:
-  pattern_level: strength
-  action: Reinforce this approach
-
-If user_rating <= 4:
-  pattern_level: weakness
-  action: Add to "What to Avoid" section
-```
-
-### Phase 3: Skill Updates
-
-Update the appropriate skill files with **evolution markers**:
+将对应技能文件加上**进化标记**并更新内容：
 
 ```markdown
 <!-- Evolution: 2025-01-12 | source: ep-2025-01-12-001 | skill: debugger -->
 
-## Pattern Added (2025-01-12)
+## 新增模式（2025-01-12）
 
 **Pattern**: Always verify callbacks are not empty functions
 
 **Source**: Episode ep-2025-01-12-001
 
 **Confidence**: 0.95
-
-### Updated Checklist
-- [ ] Verify all callbacks have implementations
-- [ ] Test callback execution paths
 ```
 
-**Correction Markers** (when fixing wrong guidance):
+### 阶段 4：整合记忆
 
-```markdown
-<!-- Correction: 2025-01-12 | was: "Use callback chain" | reason: caused stale refresh -->
+1. 更新语义记忆 `memory/semantic-patterns.json`
+2. 存储情节记忆 `memory/episodic/YYYY-MM-DD-{skill}.json`
+3. 根据应用情况和反馈更新模式置信度
+4. 清理过时模式
 
-## Corrected Guidance
+## 自我纠错（on_error hook）
 
-Use direct state monitoring instead of callback chains:
-```typescript
-// ✅ Do: Direct state monitoring
-const prevPendingCount = usePrevious(pendingCount);
-```
-```
+触发条件：
 
-### Phase 4: Memory Consolidation
+- Bash 命令返回非零退出码
+- 按技能指引执行后测试失败
+- 用户反馈指引产生了错误结果
 
-1. **Update semantic memory** (`memory/semantic-patterns.json`)
-2. **Store episodic memory** (`memory/episodic/YYYY-MM-DD-{skill}.json`)
-3. **Update pattern confidence** based on applications/feedback
-4. **Prune outdated patterns** (low confidence, no recent applications)
+## Hooks 集成
 
-## Self-Correction (on_error hook)
+### 在 Claude Code 设置中接入 hooks
 
-Triggered when:
-- Bash command returns non-zero exit code
-- Tests fail after following skill guidance
-- User reports the guidance produced incorrect results
-
-**Process:**
-
-```markdown
-## Self-Correction Workflow
-
-1. Detect Error
-   - Capture error context from working/last_error.json
-   - Identify which skill guidance was followed
-
-2. Verify Root Cause
-   - Was the skill guidance incorrect?
-   - Was the guidance misinterpreted?
-   - Was the guidance incomplete?
-
-3. Apply Correction
-   - Update skill file with corrected guidance
-   - Add correction marker with reason
-   - Update related patterns in semantic memory
-
-4. Validate Fix
-   - Test the corrected guidance
-   - Ask user to verify
-```
-
-**Example:**
-
-```markdown
-<!-- Correction: 2025-01-12 | was: "useMemo for claimable ids" | reason: stale data at click time -->
-
-## Self-Correction: Click-Time Computation
-
-**Issue**: Using useMemo for claimable IDs caused stale data
-**Fix**: Compute at click time for always-fresh data
-**Pattern**: click_time_vs_open_time_computation
-```
-
-## Self-Validation
-
-Use the validation template in `references/appendix.md` when reviewing updates.
-
-## Hooks Integration
-
-### Wiring Hooks in Claude Code Settings
-
-Add to Claude Code settings (`~/.claude/settings.json`):
+将以下内容添加到 `~/.claude/settings.json`：
 
 ```json
 {
@@ -336,42 +241,37 @@ Add to Claude Code settings (`~/.claude/settings.json`):
 }
 ```
 
-## Additional References
+## 最佳实践
 
-See `references/appendix.md` for memory structure, workflow diagrams, metrics, feedback templates, and research links.
+### 应当做
 
-## Best Practices
+- 从每一次技能交互中学习
+- 在合适的抽象层级提取模式
+- 同步更新多个相关技能
+- 跟踪置信度和应用次数
+- 使用进化/纠错标记保持可追踪性
+- 在广泛应用前先验证指引
 
-### DO
+### 不要做
 
-- ✅ Learn from EVERY skill interaction
-- ✅ Extract patterns at the right abstraction level
-- ✅ Update multiple related skills
-- ✅ Track confidence and apply counts
-- ✅ Ask for user feedback on improvements
-- ✅ Use evolution/correction markers for traceability
-- ✅ Validate guidance before applying broadly
+- 从单次经历过度泛化
+- 不跟踪置信度就更新技能
+- 忽略负面反馈
+- 做出会破坏现有功能的修改
+- 生成互相冲突的模式
+- 在不了解上下文的情况下更新技能
 
-### DON'T
+## 快速开始
 
-- ❌ Over-generalize from single experiences
-- ❌ Update skills without confidence tracking
-- ❌ Ignore negative feedback
-- ❌ Make changes that break existing functionality
-- ❌ Create contradictory patterns
-- ❌ Update skills without understanding context
+每次技能执行完成后，该代理会自动：
 
-## Quick Start
+1. 分析发生了什么
+2. 提取模式和洞见
+3. 更新相关技能文件
+4. 记录到记忆系统中供后续复用
+5. 汇报摘要给用户
 
-After any skill completes, this agent automatically:
-
-1. **Analyzes** what happened
-2. **Extracts** patterns and insights
-3. **Updates** relevant skill files
-4. **Logs** to memory for future reference
-5. **Reports** summary to user
-
-## References
+## 参考资料
 
 - [SimpleMem: Efficient Lifelong Memory for LLM Agents](https://arxiv.org/html/2601.02553v1)
 - [A Survey on the Memory Mechanism of Large Language Model Agents](https://dl.acm.org/doi/10.1145/3748302)
