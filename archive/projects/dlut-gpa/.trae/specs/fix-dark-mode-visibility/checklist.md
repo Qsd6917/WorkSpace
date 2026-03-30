@@ -1,6 +1,0 @@
-- [x] Tailwind config keys renamed to `main` and `muted`
-- [x] CSS variable `--color-text-muted` lightness increased for dark mode
-- [x] All `text-text-main` instances replaced with `text-main`
-- [x] All `text-text-muted` instances replaced with `text-muted`
-- [x] No `text-gray-500` or similar hardcoded grays remain in key components
-- [x] Dark mode input placeholders are clearly visible

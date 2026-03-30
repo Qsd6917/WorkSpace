@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"d:/WorkSpace/novels/quantum-echo/novel_complete.md\")",
+      "Bash(\"d:\\\\WorkSpace\\\\novels\\\\quantum-echo\\\\novel_complete.md\")",
+      "Bash(cmd /c \"type d:\\\\WorkSpace\\\\novels\\\\quantum-echo\\\\chapter32.md >> d:\\\\WorkSpace\\\\novels\\\\quantum-echo\\\\novel_complete.md\")",
+      "Bash(powershell -Command \"Get-Content ''d:/WorkSpace/novels/quantum-echo/chapter32.md'' | Out-File -Append ''d:/WorkSpace/novels/quantum-echo/novel_complete.md''\")",
+      "Bash(powershell -Command \"Get-Content ''d:/WorkSpace/novels/quantum-echo/expanded_chapters.md'' | Out-File -Append ''d:/WorkSpace/novels/quantum-echo/novel_complete.md''\")",
+      "Bash(powershell -Command \"\\(Get-Content ''d:/WorkSpace/novels/quantum-echo/novel_complete.md'' -Raw\\).Length\")"
+    ]
+  },
+  "model": "qwen3-coder-next"
+}
